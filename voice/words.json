@@ -1,0 +1,1147 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.073
+ },
+ {
+  "word": "silent",
+  "start": 0.113,
+  "end": 0.37
+ },
+ {
+  "word": "comedy",
+  "start": 0.41,
+  "end": 0.666
+ },
+ {
+  "word": "was",
+  "start": 0.706,
+  "end": 0.852
+ },
+ {
+  "word": "playing",
+  "start": 0.892,
+  "end": 1.185
+ },
+ {
+  "word": "when",
+  "start": 1.225,
+  "end": 1.408
+ },
+ {
+  "word": "Washington's",
+  "start": 1.448,
+  "end": 1.924
+ },
+ {
+  "word": "heaviest",
+  "start": 1.964,
+  "end": 2.294
+ },
+ {
+  "word": "snow",
+  "start": 2.334,
+  "end": 2.517
+ },
+ {
+  "word": "brought",
+  "start": 2.557,
+  "end": 2.85
+ },
+ {
+  "word": "the",
+  "start": 2.89,
+  "end": 3.036
+ },
+ {
+  "word": "theatre",
+  "start": 3.076,
+  "end": 3.369
+ },
+ {
+  "word": "roof",
+  "start": 3.409,
+  "end": 3.592
+ },
+ {
+  "word": "down",
+  "start": 3.632,
+  "end": 3.815
+ },
+ {
+  "word": "on",
+  "start": 3.855,
+  "end": 3.965
+ },
+ {
+  "word": "its",
+  "start": 4.005,
+  "end": 4.151
+ },
+ {
+  "word": "audience.",
+  "start": 4.191,
+  "end": 4.557
+ },
+ {
+  "word": "It",
+  "start": 4.557,
+  "end": 4.676
+ },
+ {
+  "word": "was",
+  "start": 4.716,
+  "end": 4.875
+ },
+ {
+  "word": "the",
+  "start": 4.915,
+  "end": 5.073
+ },
+ {
+  "word": "twenty-eighth",
+  "start": 5.113,
+  "end": 5.667
+ },
+ {
+  "word": "of",
+  "start": 5.707,
+  "end": 5.826
+ },
+ {
+  "word": "January,",
+  "start": 5.866,
+  "end": 6.222
+ },
+ {
+  "word": "nineteen",
+  "start": 6.262,
+  "end": 6.619
+ },
+ {
+  "word": "twenty-two,",
+  "start": 6.659,
+  "end": 7.134
+ },
+ {
+  "word": "at",
+  "start": 7.174,
+  "end": 7.293
+ },
+ {
+  "word": "the",
+  "start": 7.333,
+  "end": 7.491
+ },
+ {
+  "word": "Knickerbocker",
+  "start": 7.531,
+  "end": 8.085
+ },
+ {
+  "word": "Theatre.",
+  "start": 8.125,
+  "end": 8.482
+ },
+ {
+  "word": "For",
+  "start": 8.482,
+  "end": 8.63
+ },
+ {
+  "word": "over",
+  "start": 8.67,
+  "end": 8.855
+ },
+ {
+  "word": "a",
+  "start": 8.895,
+  "end": 8.969
+ },
+ {
+  "word": "day,",
+  "start": 9.009,
+  "end": 9.194
+ },
+ {
+  "word": "the",
+  "start": 9.234,
+  "end": 9.382
+ },
+ {
+  "word": "storm",
+  "start": 9.422,
+  "end": 9.644
+ },
+ {
+  "word": "later",
+  "start": 9.684,
+  "end": 9.906
+ },
+ {
+  "word": "named",
+  "start": 9.946,
+  "end": 10.168
+ },
+ {
+  "word": "for",
+  "start": 10.208,
+  "end": 10.356
+ },
+ {
+  "word": "that",
+  "start": 10.396,
+  "end": 10.581
+ },
+ {
+  "word": "theatre",
+  "start": 10.621,
+  "end": 10.918
+ },
+ {
+  "word": "had",
+  "start": 10.958,
+  "end": 11.106
+ },
+ {
+  "word": "buried",
+  "start": 11.146,
+  "end": 11.405
+ },
+ {
+  "word": "the",
+  "start": 11.445,
+  "end": 11.593
+ },
+ {
+  "word": "capital",
+  "start": 11.633,
+  "end": 11.929
+ },
+ {
+  "word": "under",
+  "start": 11.969,
+  "end": 12.191
+ },
+ {
+  "word": "twenty-eight",
+  "start": 12.231,
+  "end": 12.712
+ },
+ {
+  "word": "inches",
+  "start": 12.752,
+  "end": 13.011
+ },
+ {
+  "word": "of",
+  "start": 13.051,
+  "end": 13.162
+ },
+ {
+  "word": "snow.",
+  "start": 13.202,
+  "end": 13.424
+ },
+ {
+  "word": "Inside,",
+  "start": 13.424,
+  "end": 13.716
+ },
+ {
+  "word": "about",
+  "start": 13.756,
+  "end": 13.975
+ },
+ {
+  "word": "three",
+  "start": 14.015,
+  "end": 14.234
+ },
+ {
+  "word": "hundred",
+  "start": 14.274,
+  "end": 14.565
+ },
+ {
+  "word": "neighbours",
+  "start": 14.605,
+  "end": 15.006
+ },
+ {
+  "word": "had",
+  "start": 15.046,
+  "end": 15.192
+ },
+ {
+  "word": "walked",
+  "start": 15.232,
+  "end": 15.487
+ },
+ {
+  "word": "through",
+  "start": 15.527,
+  "end": 15.819
+ },
+ {
+  "word": "the",
+  "start": 15.859,
+  "end": 16.005
+ },
+ {
+  "word": "blizzard",
+  "start": 16.045,
+  "end": 16.373
+ },
+ {
+  "word": "for",
+  "start": 16.413,
+  "end": 16.559
+ },
+ {
+  "word": "warmth,",
+  "start": 16.599,
+  "end": 16.89
+ },
+ {
+  "word": "music",
+  "start": 16.93,
+  "end": 17.149
+ },
+ {
+  "word": "and",
+  "start": 17.189,
+  "end": 17.335
+ },
+ {
+  "word": "a",
+  "start": 17.375,
+  "end": 17.448
+ },
+ {
+  "word": "film.",
+  "start": 17.488,
+  "end": 17.707
+ },
+ {
+  "word": "Above",
+  "start": 17.707,
+  "end": 17.967
+ },
+ {
+  "word": "them,",
+  "start": 18.007,
+  "end": 18.268
+ },
+ {
+  "word": "wet",
+  "start": 18.308,
+  "end": 18.481
+ },
+ {
+  "word": "snow",
+  "start": 18.521,
+  "end": 18.738
+ },
+ {
+  "word": "kept",
+  "start": 18.778,
+  "end": 18.996
+ },
+ {
+  "word": "settling",
+  "start": 19.036,
+  "end": 19.426
+ },
+ {
+  "word": "on",
+  "start": 19.466,
+  "end": 19.597
+ },
+ {
+  "word": "a",
+  "start": 19.637,
+  "end": 19.723
+ },
+ {
+  "word": "broad,",
+  "start": 19.763,
+  "end": 20.067
+ },
+ {
+  "word": "flat",
+  "start": 20.107,
+  "end": 20.324
+ },
+ {
+  "word": "roof",
+  "start": 20.364,
+  "end": 20.582
+ },
+ {
+  "word": "that",
+  "start": 20.622,
+  "end": 20.839
+ },
+ {
+  "word": "could",
+  "start": 20.879,
+  "end": 21.139
+ },
+ {
+  "word": "not",
+  "start": 21.179,
+  "end": 21.353
+ },
+ {
+  "word": "shed",
+  "start": 21.393,
+  "end": 21.61
+ },
+ {
+  "word": "it.",
+  "start": 21.65,
+  "end": 21.824
+ },
+ {
+  "word": "Its",
+  "start": 21.824,
+  "end": 21.991
+ },
+ {
+  "word": "steel",
+  "start": 22.031,
+  "end": 22.282
+ },
+ {
+  "word": "beams",
+  "start": 22.322,
+  "end": 22.573
+ },
+ {
+  "word": "rested",
+  "start": 22.613,
+  "end": 22.905
+ },
+ {
+  "word": "on",
+  "start": 22.945,
+  "end": 23.071
+ },
+ {
+  "word": "brick",
+  "start": 23.111,
+  "end": 23.362
+ },
+ {
+  "word": "walls,",
+  "start": 23.402,
+  "end": 23.694
+ },
+ {
+  "word": "and",
+  "start": 23.734,
+  "end": 23.902
+ },
+ {
+  "word": "under",
+  "start": 23.942,
+  "end": 24.193
+ },
+ {
+  "word": "the",
+  "start": 24.233,
+  "end": 24.4
+ },
+ {
+  "word": "growing",
+  "start": 24.44,
+  "end": 24.774
+ },
+ {
+  "word": "weight",
+  "start": 24.814,
+  "end": 25.107
+ },
+ {
+  "word": "they",
+  "start": 25.147,
+  "end": 25.356
+ },
+ {
+  "word": "slowly",
+  "start": 25.396,
+  "end": 25.689
+ },
+ {
+  "word": "began",
+  "start": 25.729,
+  "end": 25.98
+ },
+ {
+  "word": "to",
+  "start": 26.02,
+  "end": 26.145
+ },
+ {
+  "word": "bend.",
+  "start": 26.185,
+  "end": 26.436
+ },
+ {
+  "word": "Then",
+  "start": 26.436,
+  "end": 26.644
+ },
+ {
+  "word": "white",
+  "start": 26.684,
+  "end": 26.934
+ },
+ {
+  "word": "plaster",
+  "start": 26.974,
+  "end": 27.307
+ },
+ {
+  "word": "dust",
+  "start": 27.347,
+  "end": 27.555
+ },
+ {
+  "word": "drifted",
+  "start": 27.595,
+  "end": 27.929
+ },
+ {
+  "word": "through",
+  "start": 27.969,
+  "end": 28.302
+ },
+ {
+  "word": "the",
+  "start": 28.342,
+  "end": 28.508
+ },
+ {
+  "word": "projector",
+  "start": 28.548,
+  "end": 28.965
+ },
+ {
+  "word": "light,",
+  "start": 29.005,
+  "end": 29.296
+ },
+ {
+  "word": "like",
+  "start": 29.336,
+  "end": 29.544
+ },
+ {
+  "word": "snow",
+  "start": 29.584,
+  "end": 29.793
+ },
+ {
+  "word": "falling",
+  "start": 29.833,
+  "end": 30.166
+ },
+ {
+  "word": "indoors.",
+  "start": 30.206,
+  "end": 30.581
+ },
+ {
+  "word": "Moments",
+  "start": 30.581,
+  "end": 30.891
+ },
+ {
+  "word": "later,",
+  "start": 30.931,
+  "end": 31.202
+ },
+ {
+  "word": "the",
+  "start": 31.242,
+  "end": 31.397
+ },
+ {
+  "word": "roof",
+  "start": 31.437,
+  "end": 31.631
+ },
+ {
+  "word": "split,",
+  "start": 31.671,
+  "end": 31.942
+ },
+ {
+  "word": "broke",
+  "start": 31.982,
+  "end": 32.214
+ },
+ {
+  "word": "free",
+  "start": 32.254,
+  "end": 32.448
+ },
+ {
+  "word": "and",
+  "start": 32.488,
+  "end": 32.643
+ },
+ {
+  "word": "crashed",
+  "start": 32.683,
+  "end": 32.993
+ },
+ {
+  "word": "through",
+  "start": 33.033,
+  "end": 33.343
+ },
+ {
+  "word": "the",
+  "start": 33.383,
+  "end": 33.538
+ },
+ {
+  "word": "balcony.",
+  "start": 33.578,
+  "end": 33.927
+ },
+ {
+  "word": "Luckily,",
+  "start": 33.927,
+  "end": 34.24
+ },
+ {
+  "word": "some",
+  "start": 34.28,
+  "end": 34.455
+ },
+ {
+  "word": "people",
+  "start": 34.495,
+  "end": 34.739
+ },
+ {
+  "word": "were",
+  "start": 34.779,
+  "end": 34.953
+ },
+ {
+  "word": "blown",
+  "start": 34.993,
+  "end": 35.202
+ },
+ {
+  "word": "toward",
+  "start": 35.242,
+  "end": 35.486
+ },
+ {
+  "word": "the",
+  "start": 35.526,
+  "end": 35.665
+ },
+ {
+  "word": "lobby,",
+  "start": 35.705,
+  "end": 35.949
+ },
+ {
+  "word": "and",
+  "start": 35.989,
+  "end": 36.129
+ },
+ {
+  "word": "rescuers",
+  "start": 36.169,
+  "end": 36.482
+ },
+ {
+  "word": "worked",
+  "start": 36.522,
+  "end": 36.766
+ },
+ {
+  "word": "through",
+  "start": 36.806,
+  "end": 37.085
+ },
+ {
+  "word": "the",
+  "start": 37.125,
+  "end": 37.264
+ },
+ {
+  "word": "night.",
+  "start": 37.304,
+  "end": 37.548
+ },
+ {
+  "word": "Unluckily,",
+  "start": 37.548,
+  "end": 38.01
+ },
+ {
+  "word": "ninety-eight",
+  "start": 38.05,
+  "end": 38.595
+ },
+ {
+  "word": "people",
+  "start": 38.635,
+  "end": 38.929
+ },
+ {
+  "word": "died,",
+  "start": 38.969,
+  "end": 39.221
+ },
+ {
+  "word": "and",
+  "start": 39.261,
+  "end": 39.428
+ },
+ {
+  "word": "one",
+  "start": 39.468,
+  "end": 39.636
+ },
+ {
+  "word": "hundred",
+  "start": 39.676,
+  "end": 40.012
+ },
+ {
+  "word": "and",
+  "start": 40.052,
+  "end": 40.22
+ },
+ {
+  "word": "thirty-three",
+  "start": 40.26,
+  "end": 40.805
+ },
+ {
+  "word": "were",
+  "start": 40.845,
+  "end": 41.055
+ },
+ {
+  "word": "injured.",
+  "start": 41.095,
+  "end": 41.473
+ },
+ {
+  "word": "It",
+  "start": 41.473,
+  "end": 41.623
+ },
+ {
+  "word": "remains",
+  "start": 41.663,
+  "end": 42.065
+ },
+ {
+  "word": "Washington's",
+  "start": 42.105,
+  "end": 42.757
+ },
+ {
+  "word": "deadliest",
+  "start": 42.797,
+  "end": 43.299
+ },
+ {
+  "word": "single-day",
+  "start": 43.339,
+  "end": 43.891
+ },
+ {
+  "word": "disaster.",
+  "start": 43.931,
+  "end": 44.433
+ },
+ {
+  "word": "Think",
+  "start": 44.433,
+  "end": 44.836
+ },
+ {
+  "word": "of",
+  "start": 44.876,
+  "end": 45.077
+ },
+ {
+  "word": "snow",
+  "start": 45.117,
+  "end": 45.452
+ },
+ {
+  "word": "on",
+  "start": 45.492,
+  "end": 45.693
+ },
+ {
+  "word": "a",
+  "start": 45.733,
+  "end": 45.867
+ },
+ {
+  "word": "table.",
+  "start": 45.907,
+  "end": 46.376
+ },
+ {
+  "word": "One",
+  "start": 46.376,
+  "end": 46.55
+ },
+ {
+  "word": "spoonful",
+  "start": 46.59,
+  "end": 46.98
+ },
+ {
+  "word": "feels",
+  "start": 47.02,
+  "end": 47.281
+ },
+ {
+  "word": "weightless,",
+  "start": 47.321,
+  "end": 47.841
+ },
+ {
+  "word": "but",
+  "start": 47.881,
+  "end": 48.055
+ },
+ {
+  "word": "spread",
+  "start": 48.095,
+  "end": 48.399
+ },
+ {
+  "word": "wet",
+  "start": 48.439,
+  "end": 48.612
+ },
+ {
+  "word": "snow",
+  "start": 48.652,
+  "end": 48.869
+ },
+ {
+  "word": "across",
+  "start": 48.909,
+  "end": 49.213
+ },
+ {
+  "word": "the",
+  "start": 49.253,
+  "end": 49.427
+ },
+ {
+  "word": "whole",
+  "start": 49.467,
+  "end": 49.727
+ },
+ {
+  "word": "tabletop,",
+  "start": 49.767,
+  "end": 50.201
+ },
+ {
+  "word": "keep",
+  "start": 50.241,
+  "end": 50.458
+ },
+ {
+  "word": "adding",
+  "start": 50.498,
+  "end": 50.802
+ },
+ {
+  "word": "more,",
+  "start": 50.842,
+  "end": 51.103
+ },
+ {
+  "word": "and",
+  "start": 51.143,
+  "end": 51.316
+ },
+ {
+  "word": "the",
+  "start": 51.356,
+  "end": 51.53
+ },
+ {
+  "word": "legs",
+  "start": 51.57,
+  "end": 51.787
+ },
+ {
+  "word": "carry",
+  "start": 51.827,
+  "end": 52.087
+ },
+ {
+  "word": "a",
+  "start": 52.127,
+  "end": 52.214
+ },
+ {
+  "word": "load",
+  "start": 52.254,
+  "end": 52.471
+ },
+ {
+  "word": "nobody",
+  "start": 52.511,
+  "end": 52.815
+ },
+ {
+  "word": "notices.",
+  "start": 52.855,
+  "end": 53.246
+ },
+ {
+  "word": "Investigators",
+  "start": 53.246,
+  "end": 53.727
+ },
+ {
+  "word": "found",
+  "start": 53.767,
+  "end": 53.974
+ },
+ {
+  "word": "faulty",
+  "start": 54.014,
+  "end": 54.254
+ },
+ {
+  "word": "construction,",
+  "start": 54.294,
+  "end": 54.776
+ },
+ {
+  "word": "although",
+  "start": 54.816,
+  "end": 55.126
+ },
+ {
+  "word": "the",
+  "start": 55.166,
+  "end": 55.303
+ },
+ {
+  "word": "theatre",
+  "start": 55.343,
+  "end": 55.618
+ },
+ {
+  "word": "had",
+  "start": 55.658,
+  "end": 55.796
+ },
+ {
+  "word": "met",
+  "start": 55.836,
+  "end": 55.974
+ },
+ {
+  "word": "the",
+  "start": 56.014,
+  "end": 56.151
+ },
+ {
+  "word": "building",
+  "start": 56.191,
+  "end": 56.501
+ },
+ {
+  "word": "code",
+  "start": 56.541,
+  "end": 56.713
+ },
+ {
+  "word": "of",
+  "start": 56.753,
+  "end": 56.856
+ },
+ {
+  "word": "its",
+  "start": 56.896,
+  "end": 57.034
+ },
+ {
+  "word": "time.",
+  "start": 57.074,
+  "end": 57.28
+ },
+ {
+  "word": "So",
+  "start": 57.28,
+  "end": 57.402
+ },
+ {
+  "word": "Washington",
+  "start": 57.442,
+  "end": 57.889
+ },
+ {
+  "word": "strengthened",
+  "start": 57.929,
+  "end": 58.458
+ },
+ {
+  "word": "its",
+  "start": 58.498,
+  "end": 58.661
+ },
+ {
+  "word": "rules,",
+  "start": 58.701,
+  "end": 58.986
+ },
+ {
+  "word": "requiring",
+  "start": 59.026,
+  "end": 59.433
+ },
+ {
+  "word": "steel",
+  "start": 59.473,
+  "end": 59.717
+ },
+ {
+  "word": "I-beams",
+  "start": 59.757,
+  "end": 60.082
+ },
+ {
+  "word": "and",
+  "start": 60.122,
+  "end": 60.285
+ },
+ {
+  "word": "better",
+  "start": 60.325,
+  "end": 60.61
+ },
+ {
+  "word": "roof",
+  "start": 60.65,
+  "end": 60.853
+ },
+ {
+  "word": "support.",
+  "start": 60.893,
+  "end": 61.259
+ },
+ {
+  "word": "The",
+  "start": 61.259,
+  "end": 61.438
+ },
+ {
+  "word": "storm",
+  "start": 61.478,
+  "end": 61.746
+ },
+ {
+  "word": "still",
+  "start": 61.786,
+  "end": 62.054
+ },
+ {
+  "word": "carries",
+  "start": 62.094,
+  "end": 62.451
+ },
+ {
+  "word": "the",
+  "start": 62.491,
+  "end": 62.669
+ },
+ {
+  "word": "Knickerbocker",
+  "start": 62.709,
+  "end": 63.334
+ },
+ {
+  "word": "name.",
+  "start": 63.374,
+  "end": 63.642
+ },
+ {
+  "word": "Snow",
+  "start": 63.642,
+  "end": 63.865
+ },
+ {
+  "word": "looks",
+  "start": 63.905,
+  "end": 64.173
+ },
+ {
+  "word": "soft,",
+  "start": 64.213,
+  "end": 64.48
+ },
+ {
+  "word": "but",
+  "start": 64.52,
+  "end": 64.699
+ },
+ {
+  "word": "every",
+  "start": 64.739,
+  "end": 65.006
+ },
+ {
+  "word": "roof",
+  "start": 65.046,
+  "end": 65.269
+ },
+ {
+  "word": "must",
+  "start": 65.309,
+  "end": 65.532
+ },
+ {
+  "word": "be",
+  "start": 65.572,
+  "end": 65.706
+ },
+ {
+  "word": "ready",
+  "start": 65.746,
+  "end": 66.013
+ },
+ {
+  "word": "to",
+  "start": 66.053,
+  "end": 66.187
+ },
+ {
+  "word": "carry",
+  "start": 66.227,
+  "end": 66.495
+ },
+ {
+  "word": "it.",
+  "start": 66.535,
+  "end": 66.713
+ }
+]

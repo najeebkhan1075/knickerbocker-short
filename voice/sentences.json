@@ -1,0 +1,126 @@
+{
+ "full_duration": 66.713083,
+ "sentence_sum_raw": 71.811291,
+ "scale": 0.9290054818816723,
+ "sentences": [
+  {
+   "sentence": "A silent comedy was playing when Washington's heaviest snow brought the theatre roof down on its audience.",
+   "start": 0.0,
+   "end": 4.557,
+   "duration": 4.557,
+   "words": 17
+  },
+  {
+   "sentence": "It was the twenty-eighth of January, nineteen twenty-two, at the Knickerbocker Theatre.",
+   "start": 4.557,
+   "end": 8.482,
+   "duration": 3.924,
+   "words": 12
+  },
+  {
+   "sentence": "For over a day, the storm later named for that theatre had buried the capital under twenty-eight inches of snow.",
+   "start": 8.482,
+   "end": 13.424,
+   "duration": 4.943,
+   "words": 20
+  },
+  {
+   "sentence": "Inside, about three hundred neighbours had walked through the blizzard for warmth, music and a film.",
+   "start": 13.424,
+   "end": 17.707,
+   "duration": 4.282,
+   "words": 16
+  },
+  {
+   "sentence": "Above them, wet snow kept settling on a broad, flat roof that could not shed it.",
+   "start": 17.707,
+   "end": 21.824,
+   "duration": 4.117,
+   "words": 16
+  },
+  {
+   "sentence": "Its steel beams rested on brick walls, and under the growing weight they slowly began to bend.",
+   "start": 21.824,
+   "end": 26.436,
+   "duration": 4.612,
+   "words": 17
+  },
+  {
+   "sentence": "Then white plaster dust drifted through the projector light, like snow falling indoors.",
+   "start": 26.436,
+   "end": 30.581,
+   "duration": 4.145,
+   "words": 13
+  },
+  {
+   "sentence": "Moments later, the roof split, broke free and crashed through the balcony.",
+   "start": 30.581,
+   "end": 33.927,
+   "duration": 3.346,
+   "words": 12
+  },
+  {
+   "sentence": "Luckily, some people were blown toward the lobby, and rescuers worked through the night.",
+   "start": 33.927,
+   "end": 37.548,
+   "duration": 3.621,
+   "words": 14
+  },
+  {
+   "sentence": "Unluckily, ninety-eight people died, and one hundred and thirty-three were injured.",
+   "start": 37.548,
+   "end": 41.473,
+   "duration": 3.924,
+   "words": 11
+  },
+  {
+   "sentence": "It remains Washington's deadliest single-day disaster.",
+   "start": 41.473,
+   "end": 44.433,
+   "duration": 2.961,
+   "words": 6
+  },
+  {
+   "sentence": "Think of snow on a table.",
+   "start": 44.433,
+   "end": 46.376,
+   "duration": 1.942,
+   "words": 6
+  },
+  {
+   "sentence": "One spoonful feels weightless, but spread wet snow across the whole tabletop, keep adding more, and the legs carry a load nobody notices.",
+   "start": 46.376,
+   "end": 53.246,
+   "duration": 6.87,
+   "words": 23
+  },
+  {
+   "sentence": "Investigators found faulty construction, although the theatre had met the building code of its time.",
+   "start": 53.246,
+   "end": 57.28,
+   "duration": 4.034,
+   "words": 15
+  },
+  {
+   "sentence": "So Washington strengthened its rules, requiring steel I-beams and better roof support.",
+   "start": 57.28,
+   "end": 61.259,
+   "duration": 3.979,
+   "words": 12
+  },
+  {
+   "sentence": "The storm still carries the Knickerbocker name.",
+   "start": 61.259,
+   "end": 63.642,
+   "duration": 2.383,
+   "words": 7
+  },
+  {
+   "sentence": "Snow looks soft, but every roof must be ready to carry it.",
+   "start": 63.642,
+   "end": 66.713,
+   "duration": 3.071,
+   "words": 12
+  }
+ ]
+}

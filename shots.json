@@ -1,0 +1,11 @@
+{
+ "duration_s": 66.713,
+ "flash": [254, 258],
+ "fps": 30,
+ "note": "1 hook theatre snow marquee golden, 2 neighbours enter storm, 3 flat roof snow grows, 4 interior seats screen dust beams, 5 collapse exterior, 6 rescue memorial, 7 snow-on-table analogy, 8 inquiry I-beam code, 9 memorial golden",
+ "shots": [
+  {"id":1,"a":0,"b":254},{"id":2,"a":254,"b":531},{"id":3,"a":531,"b":655},
+  {"id":4,"a":655,"b":917},{"id":5,"a":917,"b":1018},{"id":6,"a":1018,"b":1333},
+  {"id":7,"a":1333,"b":1597},{"id":8,"a":1597,"b":1838},{"id":9,"a":1838,"b":2001}
+ ]
+}
