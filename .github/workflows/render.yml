@@ -1,0 +1,106 @@
+name: Render Knickerbocker (2K)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  frames:
+    name: Frames ${{ matrix.start }}-${{ matrix.end }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 0, end: 100}
+          - {start: 101, end: 200}
+          - {start: 201, end: 300}
+          - {start: 301, end: 400}
+          - {start: 401, end: 500}
+          - {start: 501, end: 600}
+          - {start: 601, end: 700}
+          - {start: 701, end: 800}
+          - {start: 801, end: 900}
+          - {start: 901, end: 1000}
+          - {start: 1001, end: 1100}
+          - {start: 1101, end: 1200}
+          - {start: 1201, end: 1300}
+          - {start: 1301, end: 1400}
+          - {start: 1401, end: 1500}
+          - {start: 1501, end: 1600}
+          - {start: 1601, end: 1700}
+          - {start: 1701, end: 1800}
+          - {start: 1801, end: 1900}
+          - {start: 1901, end: 2000}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install deps
+        working-directory: remotion
+        run: npm ci --ignore-scripts
+      - name: Install Chrome headless shell
+        working-directory: remotion
+        run: npx remotion browser ensure
+      - name: Bundle once
+        working-directory: remotion
+        run: node scripts/bundle-only.mjs
+      - name: Render frames Knickerbocker ${{ matrix.start }}-${{ matrix.end }}
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: '1.333333'
+        run: node scripts/render-frames.mjs
+      - name: Upload chunk
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.start }}-${{ matrix.end }}
+          path: remotion/out/frames/
+          retention-days: 3
+          if-no-files-found: error
+
+  stitch:
+    name: Stitch + audio + QA
+    needs: frames
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download all chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: frames-dl
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Verify frame count (2001) and normalize extension
+        run: |
+          for f in frames-dl/*.png; do [ -e "$f" ] && mv "$f" "${f%.png}.jpeg"; done
+          ls frames-dl | wc -l
+          ls frames-dl | head
+          ls frames-dl | tail
+          test "$(ls frames-dl/*.jpeg | wc -l)" = "2001"
+      - name: Stitch with audio
+        run: |
+          mkdir -p out/knickerbocker/qa
+          ffmpeg -y -framerate 30 -i frames-dl/%05d.jpeg -i audio/mix.wav \
+            -map 0:v:0 -map 1:a:0 -c:v libx264 -pix_fmt yuv420p -crf 17 -preset medium \
+            -c:a aac -b:a 192k -movflags +faststart \
+            out/knickerbocker/knickerbocker-video.mp4
+      - name: QA
+        run: |
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames -of default=noprint_wrappers=1 out/knickerbocker/knickerbocker-video.mp4 | tee out/knickerbocker/qa/ffprobe.txt
+          ffmpeg -y -v error -i out/knickerbocker/knickerbocker-video.mp4 -vf "select='eq(n\,30)+eq(n\,900)+eq(n\,1800)',scale=360:-1,tile=3x1" -frames:v 1 out/knickerbocker/qa/contact.jpg
+          ls -lh out/knickerbocker/
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: knickerbocker-final
+          path: out/knickerbocker/
+          retention-days: 14
+          if-no-files-found: error
